@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML y XML - Comparativa y buenas prácticas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Comprendiendo HTML y XML</h1>
+        <nav>
+            <ul>
+                <li><a href="#reseña">Reseña académica</a></li>
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#bienformado">Documento bien formado</a></li>
+                <li><a href="#infraestructura">Infraestructura del documento</a></li>
+                <li><a href="#etiquetas">Etiquetas populares (HTML)</a></li>
+                <li><a href="#diferencias">Diferencias y similitudes</a></li>
+                <li><a href="#ejemplos">Ejemplos gráficos</a></li>
+                <li><a href="#referencias">Referencias</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="reseña">
+            <h2>Reseña académica / profesional</h2>
+            <p>
+                Soy un estudiante apasionado por la programación y el desarrollo web. 
+                Me interesa aprender sobre la estructura, el diseño y la interoperabilidad de las tecnologías web.
+                Aspiro a convertirme en desarrollador full stack y profundizar en el diseño de interfaces accesibles y eficientes.
+            </p>
+        </section>
+
+        <section id="introduccion">
+            <h2>Introducción</h2>
+            <p>
+                HTML (HyperText Markup Language) y XML (Extensible Markup Language) son lenguajes de marcado 
+                que permiten estructurar información en la web. Ambos se basan en etiquetas, 
+                pero difieren en su propósito: mientras HTML describe cómo se muestra la información, 
+                XML se enfoca en cómo se organiza y almacena.
+                (<em>Referencia: HTML Living Standard, sección 1; XML 1.1, sección 1.1</em>)
+            </p>
+        </section>
+
+        <section id="bienformado">
+            <h2>Documento bien formado</h2>
+            <p>
+                Un documento XML bien formado sigue reglas estrictas de estructura: 
+                todas las etiquetas deben cerrarse correctamente, deben estar correctamente anidadas y debe existir un único elemento raíz.
+                Esto garantiza que el archivo pueda ser interpretado por cualquier procesador XML.
+                (<em>Referencia: XML 1.1, sección 2.1</em>)
+            </p>
+        </section>
+
+        <section id="infraestructura">
+            <h2>Infraestructura del documento</h2>
+            <p>
+                Tanto HTML como XML siguen una jerarquía de elementos. En HTML, un documento típico 
+                comienza con la declaración <code>&lt;!DOCTYPE html&gt;</code>, seguida de 
+                las etiquetas <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code> y <code>&lt;body&gt;</code>. 
+                En XML, la estructura depende del contenido que se desea representar.
+                (<em>Referencia: HTML Living Standard, sección 4; XML 1.1, sección 2.8</em>)
+            </p>
+        </section>
+
+        <section id="etiquetas">
+            <h2>Etiquetas más populares en HTML</h2>
+            <ul>
+                <li><code>&lt;html&gt;</code>: Define el inicio del documento.</li>
+                <li><code>&lt;head&gt;</code>: Contiene metadatos e información del documento.</li>
+                <li><code>&lt;body&gt;</code>: Contiene el contenido visible de la página.</li>
+                <li><code>&lt;h1&gt;</code> - <code>&lt;h6&gt;</code>: Encabezados jerárquicos.</li>
+                <li><code>&lt;p&gt;</code>: Párrafos de texto.</li>
+                <li><code>&lt;a&gt;</code>: Enlaces.</li>
+                <li><code>&lt;img&gt;</code>: Inserta imágenes.</li>
+            </ul>
+            <p><em>Referencia: HTML Living Standard, sección 4.2</em></p>
+        </section>
+
+        <section id="diferencias">
+            <h2>Diferencias y similitudes entre HTML y XML</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Aspecto</th>
+                        <th>HTML</th>
+                        <th>XML</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Propósito</td>
+                        <td>Presentación visual de información.</td>
+                        <td>Almacenamiento y transporte de datos.</td>
+                    </tr>
+                    <tr>
+                        <td>Etiquetas</td>
+                        <td>Predefinidas por el estándar.</td>
+                        <td>Definidas por el usuario.</td>
+                    </tr>
+                    <tr>
+                        <td>Flexibilidad</td>
+                        <td>Menos estricta con el cierre de etiquetas.</td>
+                        <td>Muy estricta, requiere cierre correcto.</td>
+                    </tr>
+                    <tr>
+                        <td>Compatibilidad</td>
+                        <td>Interpretado por navegadores.</td>
+                        <td>Procesado por aplicaciones.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p><em>Referencias: HTML Living Standard, sección 1; XML 1.1, sección 1.2</em></p>
+        </section>
+
+        <section id="ejemplos">
+            <h2>Ejemplos gráficos</h2>
+            <p>A continuación, se presentan ejemplos de autoría propia:</p>
+
+            <h3>Ejemplo de archivo HTML</h3>
+            <img src="ejemplo-html.png" alt="Ejemplo de código HTML">
+
+            <h3>Ejemplo de archivo XML</h3>
+            <img src="ejemplo-xml.png" alt="Ejemplo de código XML">
+        </section>
+
+        <section id="referencias">
+            <h2>Referencias</h2>
+            <ul>
+                <li>
+                    WHATWG. (s.f.). <em>HTML Living Standard</em>. Recuperado de 
+                    <a href="https://html.spec.whatwg.org/" target="_blank">https://html.spec.whatwg.org/</a>
+                </li>
+                <li>
+                    W3C. (2006). <em>Extensible Markup Language (XML) 1.1 (Second Edition)</em>. Recuperado de 
+                    <a href="https://www.w3.org/TR/xml11/" target="_blank">https://www.w3.org/TR/xml11/</a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desarrollado por Steven Umaña López — 2025</p>
+    </footer>
+</body>
+</html>
